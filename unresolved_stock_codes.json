@@ -1,6 +1,6 @@
 {
-  "unresolved_count": 283,
-  "total_rows": 1684,
+  "unresolved_count": 282,
+  "total_rows": 1683,
   "items": [
     {
       "name": "APTC",
@@ -1865,17 +1865,6 @@
           "file": "종목정리_종목순 정렬.xlsx",
           "sheet": "상천정리(2023)",
           "rows": 3
-        }
-      ]
-    },
-    {
-      "name": "아이온큐",
-      "rows": 1,
-      "locations": [
-        {
-          "file": "종목정리_종목순 정렬.xlsx",
-          "sheet": "상천정리(2026)",
-          "rows": 1
         }
       ]
     },
